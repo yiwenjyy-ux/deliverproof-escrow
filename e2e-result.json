@@ -1,0 +1,63 @@
+{
+  "contractId": "CCHPGFP7ZOK6SIAHZ2RMWWPLG24HY2BUYDKVBDN52FLU7FPKWCEEX2ZF",
+  "steps": [
+    {
+      "step": "create escrow #1 (lock 25 XLM)",
+      "hash": "5d4d55d6a192911e56312e2246552f0c1400707ae607ce1f00b0e511a32fa47e",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/5d4d55d6a192911e56312e2246552f0c1400707ae607ce1f00b0e511a32fa47e",
+      "note": "id=1"
+    },
+    {
+      "step": "wrong hash rejected (simulation)",
+      "note": "HostError: Error(Contract, #5)"
+    },
+    {
+      "step": "submit correct delivery hash",
+      "hash": "d8b9160aebc1c52b6635f43987783e2c6237970462dbbb82e3d9afe3c4661c8b",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/d8b9160aebc1c52b6635f43987783e2c6237970462dbbb82e3d9afe3c4661c8b",
+      "note": ""
+    },
+    {
+      "step": "buyer releases to seller",
+      "hash": "bc1b7bb501dc16d5f8eb7999090e865157b000d32dccca103bcd2384523ca37a",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/bc1b7bb501dc16d5f8eb7999090e865157b000d32dccca103bcd2384523ca37a",
+      "note": ""
+    },
+    {
+      "step": "create escrow #2 (short deadline)",
+      "hash": "b0f9021cdc4e0de2ac3c70cfcf76bc57e280e7dd2b37801f2832297446e37598",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/b0f9021cdc4e0de2ac3c70cfcf76bc57e280e7dd2b37801f2832297446e37598",
+      "note": "id=2"
+    },
+    {
+      "step": "refund after expiry, no delivery",
+      "hash": "d76ed16fb1d41b16d5aed7448a1fc34ed560024e0fa5270eed7626b113d0d86b",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/d76ed16fb1d41b16d5aed7448a1fc34ed560024e0fa5270eed7626b113d0d86b",
+      "note": ""
+    },
+    {
+      "step": "create escrow #3",
+      "hash": "2e206bc6573d035121433232e001d40030752e4f5b4d4b6526cec079a90ff994",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/2e206bc6573d035121433232e001d40030752e4f5b4d4b6526cec079a90ff994",
+      "note": "id=3"
+    },
+    {
+      "step": "buyer raises dispute",
+      "hash": "1092ddeb3801e65460ba48488dea4b44224dfde2bb28e277d1fce134361a92b3",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/1092ddeb3801e65460ba48488dea4b44224dfde2bb28e277d1fce134361a92b3",
+      "note": ""
+    },
+    {
+      "step": "arbiter resolves (refund buyer)",
+      "hash": "e2986501e6c827655b0717ee25dcfc7fcf40826dca66865d9385b074cdf08b52",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/e2986501e6c827655b0717ee25dcfc7fcf40826dca66865d9385b074cdf08b52",
+      "note": ""
+    }
+  ],
+  "accounts": {
+    "buyer": "GAMMB5Z5VVQGXWPLIK7FIEP5ZIGVG6SKRP2R2WIZWJITTE2AX2NM7PYX",
+    "seller": "GB3BIPEEZM73L32QUPBM3QHVUNZKGDOGKOGLA7VNSRRCQMYJMGXC25DP",
+    "arbiter": "GCW2ZCV7CVPP3DX64RNY3QJFBQBVQAAFTZDRLHIW3CPLG6ODM67EEXJ2"
+  },
+  "ranAt": "2026-12-15T04:03:14.753Z"
+}

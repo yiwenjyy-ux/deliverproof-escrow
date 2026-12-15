@@ -1,0 +1,14 @@
+{
+  "network": "testnet",
+  "contractId": "CCHPGFP7ZOK6SIAHZ2RMWWPLG24HY2BUYDKVBDN52FLU7FPKWCEEX2ZF",
+  "nativeTokenId": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+  "deployer": "GAYGXZ6CEWWOM67AEZX5NHTAU6HAUX4SU67YJ5C7D3WSWOD37257IKYR",
+  "deployTx": "30d1ddbea24f648a3698f3052365e3b9666ccd2b9112473750282869737ba53e",
+  "uploadTx": "ea424f22c58763510bd049234e3723c065aed14bbb47ac99c22371592e46fb3c",
+  "wasmSha256": "88b50a13734285ac01bb981f73f93766d569049e88780d9d76a721372668c96a",
+  "wasmBytes": 8138,
+  "rpcUrl": "https://soroban-testnet.stellar.org",
+  "horizonUrl": "https://horizon-testnet.stellar.org",
+  "deployedAt": "2026-12-15T03:59:24.846Z",
+  "ttlExtensionTx": "435026cf99b3b41fdeb105cd34cf1d6f1622ca2a13d4b631b423810419b9e44f"
+}

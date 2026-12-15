@@ -1,0 +1,27 @@
+{
+  "dependencies": {
+    "@stellar/freighter-api": "6.0.1",
+    "@stellar/stellar-sdk": "17.5.0"
+  },
+  "description": "Proof-of-delivery escrow for agent commerce on Stellar: funds release only when the delivered hash matches the commitment.",
+  "devDependencies": {
+    "vite": "8.4.3"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "name": "deliverproof-escrow",
+  "private": true,
+  "scripts": {
+    "build": "vite build",
+    "deploy:testnet": "node scripts/deploy.mjs",
+    "dev": "vite",
+    "e2e:testnet": "node scripts/e2e.mjs",
+    "preview": "vite preview",
+    "test:contract": "cargo test --manifest-path contracts/escrow/Cargo.toml",
+    "verify:testnet": "node scripts/verify.mjs",
+    "mcp": "node scripts/mcp-server.mjs"
+  },
+  "type": "module",
+  "version": "0.1.0"
+}
