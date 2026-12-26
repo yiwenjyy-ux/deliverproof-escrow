@@ -10,6 +10,10 @@
 | Release tx (25 XLM paid after proven delivery) | [`bc1b7bb5…a37a`](https://stellar.expert/explorer/testnet/tx/bc1b7bb501dc16d5f8eb7999090e865157b000d32dccca103bcd2384523ca37a) |
 | Demo | `npm ci && npm run dev` — zero wallet, zero API keys (below) |
 
+## How to run
+
+Clone, then `npm ci && npm run dev` and open http://localhost:5173 (details below). No wallet, keys, or environment variables needed; it talks to the testnet contract above.
+
 ## Try it in 60 seconds (no wallet, no keys)
 
 Requires Node ≥ 22.12.
